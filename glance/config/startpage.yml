@@ -49,8 +49,10 @@
                   url: https://mail.google.com/mail/u/0/
                 - title: Proton
                   url: https://proton.me
-                - title: T3 Chat
-                  url: https://t3.chat
+                - title: Gemini
+                  url: https://gemini.google.com
+                - title: Finances
+                  url: https://finance.albionlabs.net
 
             - title: Networking
               links:
@@ -78,7 +80,7 @@
                 - title: F1
                   url: https://f1tv.formula1.com/
                 - title: TV
-                  url: https://thetvapptv.com/
+                  url: https://tvapp1.pk
                   
             - title: Social
               links:
