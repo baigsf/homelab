@@ -31,11 +31,7 @@ tools, deployments, virtualization, networking, and self-hosting.
 - **MySpeed** - Self-hosted internet speed testing
 - **Yt_Dlp** - Docker container to easily download YouTube videos with Yt_Dlp
   through a web interface
+- **Finance Tracker** - Self-hosted personal finance tracker
 
 ## To-Do
-- [x] **HTTPS For Every Service** - HTTPS for all homelab services
-- [ ] **Nextcloud** - Self-hosted cloud storage and collaboration
-- [ ] **Obsidian Sync** - Self-hosted note synchronization
-- [ ] **Sandbox Development VM** - Dedicated VM for testing and development
-- [ ] **Proxmox High Availability** - Configure HA for better resilience
 - [ ] **Kubernetes Playground** - Small cluster for learning and experimentation
